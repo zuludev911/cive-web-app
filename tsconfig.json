@@ -18,8 +18,16 @@
       }
     ],
     "paths": {
-      "@/*": ["./src/*"]
-    }
+      "@/*": ["./src/*"],
+      "@/components/*": ["./src/app/components/*"],
+      "@/lib/*": ["./src/app/lib/*"],
+      "@/config/*": ["./src/app/config/*"],
+      "@/types/*": ["./src/app/types/*"],
+      "@/services/*": ["./src/app/services/*"],
+      "@/store/*": ["./src/app/store/*"],
+      "@/hooks/*": ["./src/app/hooks/*"]
+    },
+    "target": "ES2017"
   },
   "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
   "exclude": ["node_modules"]
