@@ -15,6 +15,17 @@ const config: Config = {
       },
     },
   },
-  plugins: [],
+  plugins: [
+    function ({ addUtilities }: any) {
+      addUtilities({
+        ".w-\\(--sidebar-width\\)": {
+          width: "var(--sidebar-width)",
+        },
+        ".w-\\(--sidebar-width-icon\\)": {
+          width: "var(--sidebar-width-icon)",
+        },
+      });
+    },
+  ],
 };
 export default config;

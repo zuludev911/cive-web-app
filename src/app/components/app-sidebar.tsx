@@ -55,7 +55,7 @@ export function AppSidebar({
   );
 
   return (
-    <Sidebar className={cn(className)}>
+    <Sidebar collapsible="icon" className={cn(className)}>
       <SidebarHeader className="border-b">
         <div className="flex items-center gap-3 p-2">
           <Image

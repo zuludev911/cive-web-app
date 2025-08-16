@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo } from "react";
+import { useMemo, useState } from "react";
 import {
   SidebarInset,
   SidebarProvider,
@@ -28,6 +28,10 @@ export default function ClientAppShell({
   company: Instance;
   children: React.ReactNode;
 }) {
+  const [sidebarOpen, setSidebarOpen] = useState(true);
+
+  console.log("Sidebar state:", sidebarOpen);
+
   const crumb = useMemo(
     () => ({
       parent: "Aplicación",
@@ -37,7 +41,7 @@ export default function ClientAppShell({
   );
 
   return (
-    <SidebarProvider>
+    <SidebarProvider open={sidebarOpen} onOpenChange={setSidebarOpen}>
       <AppSidebar company={company} />
       <SidebarInset>
         <header className="flex h-16 shrink-0 items-center gap-2 border-b px-4">

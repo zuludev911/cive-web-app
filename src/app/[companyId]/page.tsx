@@ -8,7 +8,7 @@ import { useParams } from "next/navigation";
 
 export default function DashboardPage() {
   // const { addSale } = useActiveSales()
-  const { companyId } = useParams();
+  // const { companyId } = useParams();
 
   return (
     <div className="grid gap-4">
